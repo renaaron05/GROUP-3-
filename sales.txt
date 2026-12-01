@@ -1,0 +1,2 @@
+1001|Toyota Fortuner LTD|Hannah Verdejo|09471916833|Sto. Tomas City Batangas|1|2026-11-30|2.00|50.00|1.00|0.12|1.12
+1001|Toyota Fortuner 2.8 LTD|Hannah Verdejo|09471916833|Sto. Tomas City Batangas|1|2026-12-01|2600000.00|50.00|1300000.00|156000.00|1456000.00
